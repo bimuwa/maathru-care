@@ -142,8 +142,10 @@ Chatbot endpoints are documented in [chatbot/README.md](chatbot/README.md).
 | :--- | :--- | :--- |
 | NUWANTHA P.A.T. | IT22284716 | Lead AI & Computer Vision Integration / Full-Stack Mobile Engineer |
 | LIVERA S.D | IT22638168 | Mood-aware Conversational Support (Chatbot) |
-| [Name 3] | [ID 3] | [Role 3] |
-| [Name 4] | [ID 4] | [Role 4] |
+| RANDINU P.V.K.V | IT22557506 | Pregnancy Risk Prediction & Health Monitoring Module |
+| Thirimanne D.P.B.| IT22272386 |  AI-Assisted CTG Interpretation Module: Image
+Based Fetal Heart Rate and Uterine Contraction Reconstruction with 
+Fetal Well-Being Classification |
 
 ---
 
