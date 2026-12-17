@@ -126,6 +126,7 @@ Chatbot endpoints are documented in [chatbot/README.md](chatbot/README.md).
 
 ### LIVERA S.D
 - **Student ID**: IT22638168
+- **University Email**: [it22638168@my.sliit.lk](mailto:it22638168@my.sliit.lk)
 - **Role**: Mood-aware Conversational Support Component
 
 #### Detailed Module Responsibilities:
